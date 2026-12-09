@@ -8,4 +8,11 @@ public class FizzBuzzTest {
         assertEquals("1", fb.convert(1));
         assertEquals("2", fb.convert(2));
     }
+
+    @Test
+    void shouldReturnFizzForMultiplesOfThree() {
+        FizzBuzz fb = new FizzBuzz();
+        assertEquals("Fizz", fb.convert(3));
+        assertEquals("Fizz", fb.convert(6));
+    }
 }
