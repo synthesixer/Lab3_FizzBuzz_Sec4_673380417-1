@@ -22,4 +22,11 @@ public class FizzBuzzTest {
         assertEquals("Buzz", fb.convert(5));
         assertEquals("Buzz", fb.convert(10));
     }
+
+    @Test
+    void shouldReturnFizzBuzzForMultiplesOfThreeAndFive() {
+        FizzBuzz fb = new FizzBuzz();
+        assertEquals("FizzBuzz", fb.convert(15));
+        assertEquals("FizzBuzz", fb.convert(30));
+    }
 }
